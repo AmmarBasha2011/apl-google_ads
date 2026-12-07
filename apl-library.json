@@ -1,0 +1,20 @@
+{
+  "name": "google_ads",
+  "package": "google-ads",
+  "version": "1.0.0",
+  "title": "مكتبة google_ads — مكتبة examples للغة APL للغة APL",
+  "description": "مكتبة examples للغة APL. كلمات عربية للغة APL تلف حزمة examples.",
+  "entry": "google_ads_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "google-ads"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "google_ads"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-google_ads"
+}
